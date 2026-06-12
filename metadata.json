@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Customer Analytics",
+  "description": "An interactive business intelligence dashboard performing cohort retention analysis, RFM segmentation, and customer lifetime value (CLV) evaluation from e-commerce transaction data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
